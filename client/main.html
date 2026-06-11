@@ -1,0 +1,27 @@
+<head>
+  <title>Meteor Change Streams fanout repro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+
+<body>
+  <main>
+    <h1>Meteor Change Streams fanout repro</h1>
+    <p>Meteor release: <code id="release">loading</code></p>
+
+    <div class="toolbar">
+      <button id="seed" type="button">Seed 200 envs</button>
+      <button id="open-subs" type="button">Open 200 subscriptions</button>
+      <button id="churn" type="button">Run 100 writes</button>
+      <button id="stop-subs" type="button">Stop subscriptions</button>
+    </div>
+
+    <dl>
+      <dt>Open subscriptions</dt>
+      <dd id="subscription-count">0</dd>
+      <dt>Visible docs in client</dt>
+      <dd id="visible-docs">0</dd>
+      <dt>Last result</dt>
+      <dd><code id="last-result">none</code></dd>
+    </dl>
+  </main>
+</body>

@@ -1,0 +1,10 @@
+{
+  "packages": {
+    "mongo": {
+      "reactivity": ["changeStreams", "oplog", "polling"],
+      "changeStream": {
+        "waitUntilCaughtUpWarnMs": 5000
+      }
+    }
+  }
+}
