@@ -4,7 +4,7 @@ This repo is a small Meteor `3.5-rc.1` reproduction for investigating MongoDB
 Change Streams fanout with many distinct DDP publication selectors on the same
 hot collection.
 
-It is based on the production/beta pattern observed by Quave:
+It is based on a real-world production/beta load pattern:
 
 - many app/environment detail pages open distinct subscriptions;
 - those subscriptions observe the same hot deployment/status collection;
@@ -137,7 +137,7 @@ In local testing this also produced repeated Change Stream restart logs and
 the actual Change Streams reproduction, or `settings-oplog.json` when testing
 against standalone MongoDB.
 
-## Quave ONE / Remote Mongo Run
+## Remote Mongo Run
 
 For a managed MongoDB replica set, provide `MONGO_URL` and do not provide
 `MONGO_OPLOG_URL` when testing Change Streams:
