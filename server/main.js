@@ -1,6 +1,7 @@
 import { Meteor } from "meteor/meteor";
 import { check, Match } from "meteor/check";
 import { HotDeployments } from "../imports/api/hot-deployments";
+import "./probe";
 
 const DEFAULT_ENV_COUNT = 1200;
 const DEFAULT_DOCS_PER_ENV = 3;
